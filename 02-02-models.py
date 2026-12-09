@@ -1,10 +1,10 @@
 from dotenv import load_dotenv
 from langchain.agents import create_agent
 from langchain.chat_models import init_chat_model
+from langchain_community.chat_models.tongyi import ChatTongyi
+
 import os
 import json
-
-from langchain_community.chat_models.tongyi import ChatTongyi
 
 load_dotenv()
 

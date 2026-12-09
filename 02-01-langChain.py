@@ -1,10 +1,8 @@
-from openai import OpenAI
 from dotenv import load_dotenv
 from langchain.tools import tool
 from langchain.agents import create_agent
 
 import json
-import os
 
 load_dotenv()
 
